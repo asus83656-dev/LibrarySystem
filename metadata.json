@@ -1,0 +1,5 @@
+{
+  "name": "LIBRARYSYTEM",
+  "description": "A modern Library Management System with an AI-powered Developer Mode that can export system logic to optimized C code.",
+  "requestFramePermissions": []
+}
